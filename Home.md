@@ -10,3 +10,5 @@ Nova is more sophisticated and compact, much easier to use. So i don't see it be
 about 2 hours.
 ### How are you?
 Good. thanks for asking (:
+### Will there be plugin support for Elipse And Nova.
+Nova is no longer being updated sadly; But Elipse will have easy-to-code plugins and plugin support around updates 1.1 or 1.2!
